@@ -280,17 +280,34 @@ ul { margin: 0; padding: 0; list-style: none; }
   .nav-link { padding: .8em .6em; font-size: 1.05rem; }
   .nav-cta { margin: 8px 0 0; }
 }
+/* Tablets pequenos / celulares grandes: produtos em 2 colunas */
 @media (max-width: 680px) {
-  .produtos-grid { grid-template-columns: repeat(2, 1fr); }
+  .produtos-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .produto-body { padding: 14px 13px 15px; gap: 6px; }
+  .produto-body h3 { font-size: 1rem; line-height: 1.2; }
+  .produto-body p { font-size: .84rem; }
+  /* Preço em cima, botão embaixo ocupando a largura toda (não fica apertado) */
+  .produto-rodape { flex-direction: column; align-items: stretch; gap: 9px; }
+  .produto-rodape .btn { width: 100%; }
+  .preco { font-size: 1.1rem; }
 }
+/* Celulares */
 @media (max-width: 560px) {
   body { font-size: 16px; }
-  .section { padding: 60px 0; }
-  .pillars { grid-template-columns: 1fr; }
-  .footer-grid { grid-template-columns: 1fr; }
-  .footer-bottom { padding-bottom: 84px; } /* espaço p/ botão flutuante */
+  .section { padding: 56px 0; }
+  .container { padding: 0 18px; }
+  .section-head { margin-bottom: 36px; }
+  .hero-inner { padding: 52px 18px 58px; }
+  .hero-title { font-size: clamp(1.9rem, 8vw, 2.4rem); }
+  .hero-actions { flex-direction: column; }
   .hero-actions .btn { width: 100%; }
-  .produto-body h3 { font-size: 1.05rem; }
+  .pillars { grid-template-columns: 1fr; }
+  .features { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 26px; padding: 44px 18px 34px; }
+  .footer-bottom { padding-bottom: 88px; } /* espaço p/ o botão flutuante do WhatsApp */
+  .wa-float { width: 54px; height: 54px; right: 14px; bottom: 14px; }
+  .inaug-frase { font-size: 1.3rem; }
+  .loc-end { font-size: 1.05rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
