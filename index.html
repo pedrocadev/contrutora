@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  SITE RENOVA — Materiais de Construção (página única)
+  Stack: HTML + CSS + JavaScript puro (estático).
+  Seções (procure por "SEÇÃO ..." abaixo):
+    1. HEADER / MENU
+    2. HERO
+    3. PILARES (selos de destaque)
+    4. PRODUTOS
+    5. DIFERENCIAIS
+    6. SOBRE + INAUGURAÇÃO
+    7. LOCALIZAÇÃO
+    8. CONTATO
+    9. RODAPÉ
+  ============================================================
+  IMPORTANTE — DADOS QUE VOCÊ PODE TROCAR:
+   • WhatsApp: procure por "5521999999999" (número de EXEMPLO) e troque
+     pelo número real da loja em TODOS os lugares (com DDD, sem espaços).
+   • Preços/produtos: são ilustrativos; edite nos cartões da SEÇÃO PRODUTOS.
+   • Instagram/endereço: já preenchidos com os dados do panfleto.
+  ============================================================
+-->
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>RENOVA Materiais de Construção | Tudo para sua obra e para o reparo do seu lar</title>
+  <meta name="description" content="RENOVA Materiais de Construção em C. Soares. Cimento, tijolo, areia, tinta, elétrica, hidráulica, ferramentas e mais. Produtos de qualidade e atendimento especializado." />
+  <meta name="theme-color" content="#111111" />
+
+  <!-- Open Graph (prévia ao compartilhar o link). Ajuste a URL quando publicar. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="RENOVA Materiais de Construção" />
+  <meta property="og:description" content="Tudo para sua obra e para o reparo do seu lar. Produtos de qualidade e atendimento especializado." />
+  <meta property="og:image" content="assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <link rel="icon" href="assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="assets/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="assets/favicon-180.png" />
+
+  <!-- Marca a página como "com JavaScript" antes de renderizar (animações só
+       escondem conteúdo se o JS estiver ativo; sem JS, tudo aparece normal). -->
+  <script>document.documentElement.className = "js";</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Oswald (títulos, estilo industrial) + Inter (texto) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===================== 1. HEADER / MENU ===================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="RENOVA Materiais de Construção — Início">
+        <!-- Ícone de telhado/casa (mesma ideia do logo do panfleto) -->
+        <svg class="brand-roof" viewBox="0 0 48 32" aria-hidden="true">
+          <path d="M4 24L24 6l20 18" />
+          <path d="M1 24h46" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">RENOVA</span>
+          <span class="brand-tag">Materiais de Construção</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#inicio" class="nav-link">Início</a>
+        <a href="#produtos" class="nav-link">Produtos</a>
+        <a href="#diferenciais" class="nav-link">Diferenciais</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#localizacao" class="nav-link">Localização</a>
+        <a href="#contato" class="nav-link">Contato</a>
+        <a href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20RENOVA." target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta">WhatsApp</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== 2. HERO ===================== -->
+    <section class="hero" id="inicio">
+      <!-- Listra de obra (amarelo/preto) no topo do hero -->
+      <div class="hazard" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-eyebrow reveal">Sua nova loja de materiais de construção</div>
+        <h1 class="hero-title reveal">
+          Tudo para sua <span class="hl">obra</span> e para o <span class="hl">reparo do seu lar</span>
+        </h1>
+        <p class="hero-sub reveal">
+          Do alicerce ao acabamento: cimento, tijolo, areia, tintas, elétrica, hidráulica,
+          ferramentas e muito mais — com produtos de qualidade e atendimento que entende da sua obra.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">Pedir orçamento no WhatsApp</a>
+          <a href="#produtos" class="btn btn-ghost btn-lg">Ver produtos</a>
+        </div>
+      </div>
+
+      <div class="hazard" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===================== 3. PILARES (selos) ===================== -->
+    <section class="pillars-wrap">
+      <div class="container">
+        <ul class="pillars">
+          <li class="pillar reveal">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 21.5 7.1 18.2l.9-5.5-4-3.9L9.5 8z"/></svg>
+            <div><h3>Produtos de Qualidade</h3><p>Marcas confiáveis para cada etapa da obra.</p></div>
+          </li>
+          <li class="pillar reveal">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg>
+            <div><h3>Tudo para sua Obra</h3><p>Do alicerce ao acabamento, em um só lugar.</p></div>
+          </li>
+          <li class="pillar reveal">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3l7 7-4 4-7-7zM10 7L3 14v7h7l7-7"/></svg>
+            <div><h3>Reparo do seu Lar</h3><p>Itens para consertos e manutenção do dia a dia.</p></div>
+          </li>
+          <li class="pillar reveal">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg>
+            <div><h3>Atendimento Especializado</h3><p>Ajudamos você a comprar certo e economizar.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== 4. PRODUTOS ===================== -->
+    <!-- Cada produto é um <article class="produto">. Para editar: troque a imagem
+         (assets/produtos/…), o título (<h3>), a descrição (<p>) e o preço (.preco).
+         O botão de WhatsApp já leva o nome do produto na mensagem. -->
+    <section class="section" id="produtos">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="kicker">Nossos produtos</span>
+          <h2>O que você encontra na RENOVA</h2>
+          <p class="section-lead">Uma linha completa para construir, reformar e reparar. Preços e itens ilustrativos — consulte disponibilidade e valores atualizados.</p>
+        </header>
+
+        <div class="produtos-grid">
+          <article class="produto reveal">
+            <div class="produto-img"><img src="assets/produtos/cimento.jpg" alt="Sacos de cimento" loading="lazy" width="640" height="480" /></div>
+            <div class="produto-body">
+              <h3>Cimento CP II 50kg</h3>
+              <p>Saco de 50kg para concreto, argamassa e assentamento em geral.</p>
+              <div class="produto-rodape"><span class="preco">R$ 32,90</span>
+                <a class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer" href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Cimento%20CP%20II%2050kg.">Pedir</a></div>
+            </div>
+          </article>
+
+          <article class="produto reveal">
+            <div class="produto-img"><img src="assets/produtos/tijolo.jpg" alt="Tijolos cerâmicos" loading="lazy" width="640" height="480" /></div>
+            <div class="produto-body">
+              <h3>Tijolo Cerâmico</h3>
+              <p>Tijolo baiano de 6 furos, resistente e leve para alvenaria.</p>
+              <div class="produto-rodape"><span class="preco">R$ 1,20 <small>/un</small></span>
+                <a class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer" href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Tijolo%20Cer%C3%A2mico.">Pedir</a></div>
+            </div>
+          </article>
+
+          <article class="produto reveal">
+            <div class="produto-img"><img src="assets/produtos/areia.jpg" alt="Areia para construção" loading="lazy" width="640" height="480" /></div>
+            <div class="produto-body">
+              <h3>Areia Média Lavada</h3>
+              <p>Ideal para argamassa e concreto. Venda por m³ ou saco.</p>
+              <div class="produto-rodape"><span class="preco">R$ 129,90 <small>/m³</small></span>
+                <a class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer" href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Areia%20M%C3%A9dia.">Pedir</a></div>
+            </div>
+          </article>
+
+          <article class="produto reveal">
+            <div class="produto-img"><img src="assets/produtos/tinta.jpg" alt="Latas de tinta" loading="lazy" width="640" height="480" /></div>
+            <div class="produto-body">
+              <h3>Tinta Acrílica 18L</h3>
+              <p>Alto rendimento, acabamento fosco e diversas cores.</p>
+              <div class="produto-rodape"><span class="preco">R$ 189,90</span>
+                <a class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer" href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Tinta%20Acr%C3%ADlica%2018L.">Pedir</a></div>
+            </div>
+          </article>
+
+          <article class="produto reveal">
+            <div class="produto-img"><img src="assets/produtos/eletrico.jpg" alt="Fios e cabos elétricos" loading="lazy" width="640" height="480" /></div>
+            <div class="produto-body">
+              <h3>Material Elétrico</h3>
+              <p>Fios, cabos, disjuntores, tomadas e interruptores.</p>
+              <div class="produto-rodape"><span class="preco">a partir de R$ 4,90</span>
+                <a class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer" href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Material%20El%C3%A9trico.">Pedir</a></div>
+            </div>
+          </article>
+
+          <article class="produto reveal">
+            <div class="produto-img"><img src="assets/produtos/tubo-pvc.jpg" alt="Tubos e conexões de PVC" loading="lazy" width="640" height="480" /></div>
+            <div class="produto-body">
+              <h3>Tubos e Conexões PVC</h3>
+              <p>Hidráulica e esgoto em várias bitolas e conexões.</p>
+              <div class="produto-rodape"><span class="preco">a partir de R$ 12,90</span>
+                <a class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer" href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Tubos%20e%20Conex%C3%B5es%20PVC.">Pedir</a></div>
+            </div>
+          </article>
+
+          <article class="produto reveal">
+            <div class="produto-img"><img src="assets/produtos/furadeira.jpg" alt="Furadeira e parafusadeira" loading="lazy" width="640" height="480" /></div>
+            <div class="produto-body">
+              <h3>Furadeira / Parafusadeira</h3>
+              <p>Furadeira de impacto e parafusadeira para obra e reparos.</p>
+              <div class="produto-rodape"><span class="preco">R$ 249,90</span>
+                <a class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer" href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Furadeira%2FParafusadeira.">Pedir</a></div>
+            </div>
+          </article>
+
+          <article class="produto reveal">
+            <div class="produto-img"><img src="assets/produtos/piso.jpg" alt="Piso e revestimento cerâmico" loading="lazy" width="640" height="480" /></div>
+            <div class="produto-body">
+              <h3>Piso e Revestimento</h3>
+              <p>Pisos e azulejos cerâmicos, do básico ao decorado.</p>
+              <div class="produto-rodape"><span class="preco">a partir de R$ 27,90 <small>/m²</small></span>
+                <a class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer" href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Piso%20e%20Revestimento.">Pedir</a></div>
+            </div>
+          </article>
+
+          <article class="produto reveal">
+            <div class="produto-img"><img src="assets/produtos/vergalhao.jpg" alt="Vergalhão de aço" loading="lazy" width="640" height="480" /></div>
+            <div class="produto-body">
+              <h3>Vergalhão de Aço CA-50</h3>
+              <p>Barras de aço para estrutura e concreto armado.</p>
+              <div class="produto-rodape"><span class="preco">a partir de R$ 42,00</span>
+                <a class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer" href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Vergalh%C3%A3o%20CA-50.">Pedir</a></div>
+            </div>
+          </article>
+
+          <article class="produto reveal">
+            <div class="produto-img"><img src="assets/produtos/telha.jpg" alt="Telhas" loading="lazy" width="640" height="480" /></div>
+            <div class="produto-body">
+              <h3>Telhas</h3>
+              <p>Telhas cerâmicas e de fibrocimento para sua cobertura.</p>
+              <div class="produto-rodape"><span class="preco">a partir de R$ 3,50</span>
+                <a class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer" href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Tenho%20interesse%20em%20Telhas.">Pedir</a></div>
+            </div>
+          </article>
+        </div>
+
+        <p class="produtos-nota reveal">Não achou o que procura? Temos muito mais na loja. <a href="#contato">Fale com a gente</a> e monte seu orçamento.</p>
+      </div>
+    </section>
+
+    <!-- ===================== 5. DIFERENCIAIS ===================== -->
+    <section class="section section-dark" id="diferenciais">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="kicker kicker-light">Por que a RENOVA</span>
+          <h2>Vantagens de comprar com a gente</h2>
+        </header>
+        <div class="features">
+          <article class="feature reveal">
+            <div class="feature-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l2-6h11l3 4h2v5h-3M3 13v3h3M18 16h-6M3 13h13"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/></svg></div>
+            <h3>Entrega na sua obra</h3>
+            <p>Levamos o material até a sua obra na região, com agilidade.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5M16 4v5"/></svg></div>
+            <h3>Grande variedade</h3>
+            <p>Estoque completo para não faltar nada no meio da obra.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1.4 1.1-2 2.5-2s2.5.6 2.5 2-1.1 2-2.5 2-2.5.6-2.5 2 1.1 2 2.5 2 2.5-.6 2.5-2"/></svg></div>
+            <h3>Preço justo</h3>
+            <p>Boas condições e ofertas para quem constrói e reforma.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+            <h3>Atendimento próximo</h3>
+            <p>Orientação de quem entende de obra, do começo ao fim.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. SOBRE + INAUGURAÇÃO ===================== -->
+    <section class="section" id="sobre">
+      <div class="container sobre-grid">
+        <div class="sobre-copy reveal">
+          <span class="kicker">Quem somos</span>
+          <h2>Uma nova loja para o seu bairro</h2>
+          <p>
+            A RENOVA Materiais de Construção chega para ser a parceira da sua obra e do seu lar.
+            Reunimos qualidade, variedade e um atendimento que ajuda você a comprar certo,
+            sem desperdício. Seja uma grande construção ou aquele reparo do fim de semana,
+            aqui você encontra o que precisa e sai com a solução na mão.
+          </p>
+          <ul class="sobre-list">
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Produtos de qualidade e marcas confiáveis</li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Do material bruto ao acabamento</li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Atendimento especializado e próximo</li>
+          </ul>
+        </div>
+
+        <!-- Cartão de inauguração (dados do panfleto) -->
+        <aside class="inaug reveal">
+          <div class="hazard-mini" aria-hidden="true"></div>
+          <div class="inaug-body">
+            <span class="inaug-badge">Inauguração</span>
+            <p class="inaug-frase">Venha conhecer sua nova loja!</p>
+            <div class="inaug-linha">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>
+              <span><strong>20/07</strong> — Segunda-feira</span>
+            </div>
+            <div class="inaug-linha">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span><strong>10:00</strong></span>
+            </div>
+            <div class="inaug-linha">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>Rua Kilvio Santos, 1111 — C. Soares</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== 7. LOCALIZAÇÃO ===================== -->
+    <section class="section section-dark" id="localizacao">
+      <div class="container loc-grid">
+        <div class="loc-copy reveal">
+          <span class="kicker kicker-light">Onde estamos</span>
+          <h2>Fácil de chegar</h2>
+          <p class="loc-end">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            Rua Kilvio Santos, nº 1111 — C. Soares<br /><small>(ao lado da Auto Peças Rezende)</small>
+          </p>
+          <!-- O botão abre a busca do endereço no Google Maps (sem depender de mapa embutido) -->
+          <a class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer"
+             href="https://www.google.com/maps/search/?api=1&query=Rua%20Kilvio%20Santos%201111%20C.%20Soares">Como chegar</a>
+        </div>
+        <div class="loc-card reveal">
+          <svg class="loc-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <p>Estamos de portas abertas para atender você e a sua obra. Passe na loja ou fale com a gente pelo WhatsApp.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 8. CONTATO ===================== -->
+    <section class="section" id="contato">
+      <div class="container contato-grid">
+        <div class="contato-copy reveal">
+          <span class="kicker">Contato</span>
+          <h2>Faça seu orçamento agora</h2>
+          <p class="contato-lead">Chame no WhatsApp ou preencha os campos ao lado — a mensagem já vai montada para o nosso WhatsApp.</p>
+
+          <ul class="contato-list">
+            <li>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2z"/></svg>
+              <a href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20RENOVA." target="_blank" rel="noopener noreferrer">WhatsApp: (21) 99999-9999</a>
+            </li>
+            <li>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></svg>
+              <a href="https://instagram.com/renovamatconstrucoes" target="_blank" rel="noopener noreferrer">@renovamatconstrucoes</a>
+            </li>
+            <li>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              Rua Kilvio Santos, 1111 — C. Soares
+            </li>
+          </ul>
+        </div>
+
+        <!-- Formulário que monta uma mensagem e abre o WhatsApp (não precisa de servidor) -->
+        <form class="contato-form reveal" id="orcamentoForm" novalidate>
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required placeholder="Seu nome" />
+          </div>
+          <div class="field">
+            <label for="produto">Produto / serviço de interesse</label>
+            <input type="text" id="produto" name="produto" placeholder="Ex.: cimento, tinta, tijolo…" />
+          </div>
+          <div class="field">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Conte o que você precisa para a sua obra"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block">Enviar pelo WhatsApp</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== 9. RODAPÉ ===================== -->
+  <footer class="site-footer">
+    <div class="hazard" aria-hidden="true"></div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="brand" aria-label="RENOVA — Início">
+          <svg class="brand-roof" viewBox="0 0 48 32" aria-hidden="true"><path d="M4 24L24 6l20 18"/><path d="M1 24h46"/></svg>
+          <span class="brand-text"><span class="brand-name">RENOVA</span><span class="brand-tag">Materiais de Construção</span></span>
+        </a>
+        <p class="footer-desc">Tudo para sua obra e para o reparo do seu lar.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <a href="#produtos">Produtos</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#localizacao">Localização</a>
+        <a href="#contato">Contato</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <a href="https://wa.me/5521999999999" target="_blank" rel="noopener noreferrer">WhatsApp: (21) 99999-9999</a>
+        <a href="https://instagram.com/renovamatconstrucoes" target="_blank" rel="noopener noreferrer">@renovamatconstrucoes</a>
+        <span class="footer-plain">Rua Kilvio Santos, 1111 — C. Soares</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© <span id="year">2026</span> RENOVA Materiais de Construção. Todos os direitos reservados.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp -->
+  <a class="wa-float" href="https://wa.me/5521999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20RENOVA." target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2zm5.9 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-5-4.4-5.1-4.6-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5l.9 2.1c.1.2.1.4 0 .6l-.4.6c-.2.2-.4.4-.2.8.3.4 1 1.6 2 2.5 1.3 1.1 2.3 1.5 2.7 1.6.3.1.5.1.7-.1l1-1.1c.2-.3.5-.2.8-.1l2 1c.3.1.5.2.6.3.1.2.1.9-.2 1.7z"/></svg>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
